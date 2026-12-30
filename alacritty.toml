@@ -1,5 +1,3 @@
-
-
 [cursor]
 blink_interval = 500
 thickness = 0.15
@@ -10,7 +8,7 @@ blinking = "Always"
 shape = "Beam"
 
 [font]
-size = 12
+size = 14
 
 [font.bold]
 family = "Mononoki Nerd Font"
@@ -35,7 +33,8 @@ history = 10000
 save_to_clipboard = false
 
 [window]
-opacity = 0.5
+opacity = 0.75
+blur = true
 
 [window.class]
 general = "Alacritty"
@@ -49,3 +48,4 @@ y = 2
 import = [
 	"~/.config/alacritty/catppuccin-mocha.toml"
 ]
+
